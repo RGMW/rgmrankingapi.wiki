@@ -1,8 +1,3 @@
-## rgmrankingapi documentation
-
-
-
-
 ## **promote**
 
 **Arguments:**
